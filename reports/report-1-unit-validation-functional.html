@@ -1,0 +1,2159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>NestMind V2 — Report 1: Unit, Validation, Functional &amp; UI/UX</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B1120; color: #E2E8F0; margin: 0; padding: 32px; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; color: #F8FAFC; }
+    .sub { color: #94A3B8; margin-bottom: 24px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .kpi { background: #111827; border: 1px solid #1E293B; border-radius: 12px; padding: 16px; }
+    .kpi .label { font-size: 12px; color: #94A3B8; text-transform: uppercase; }
+    .kpi .val { font-size: 28px; font-weight: 700; margin-top: 6px; color: #4ADE80; }
+    h2 { margin-top: 28px; color: #F8FAFC; font-size: 18px; }
+    table { width: 100%; border-collapse: collapse; background: #111827; border: 1px solid #1E293B; border-radius: 10px; overflow: hidden; margin-top: 10px; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #1E293B; font-size: 13px; }
+    th { background: #1E293B; color: #CBD5E1; font-weight: 600; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .pass { background: rgba(34, 197, 94, 0.16); color: #4ADE80; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .fail { background: rgba(239, 68, 68, 0.16); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+    code { color: #A5B4FC; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>NestMind V2 — Report 1: Unit, Validation, Functional &amp; UI/UX</h1>
+    <div class="sub">Core Automated Suite • Generated 2026-12-13T12:34:36.900Z</div>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Total Executed</div><div class="val">297</div></div>
+      <div class="kpi"><div class="label">Passed</div><div class="val">297</div></div>
+      <div class="kpi"><div class="label">Failed</div><div class="val">0</div></div>
+      <div class="kpi"><div class="label">Success Rate</div><div class="val">100%</div></div>
+    </div>
+    <h2>Category Breakdown</h2>
+    <table>
+      <thead><tr><th>Test Category</th><th>Total</th><th>Passed</th><th>Failed</th><th>Status</th></tr></thead>
+      <tbody>
+        
+      <tr>
+        <td>Unit Testing</td>
+        <td>95</td>
+        <td>95</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+      <tr>
+        <td>Validation Testing</td>
+        <td>98</td>
+        <td>98</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+      <tr>
+        <td>Functional Testing</td>
+        <td>89</td>
+        <td>89</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+      <tr>
+        <td>UI/UX Testing</td>
+        <td>15</td>
+        <td>15</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+        <tr><td><strong>Total Live Executed</strong></td><td><strong>297</strong></td><td><strong>297</strong></td><td><strong>0</strong></td><td><span class="badge pass">100% PASS</span></td></tr>
+      </tbody>
+    </table>
+    
+    
+    <h2>Detailed Test Cases (297)</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Category</th><th>Test Case</th><th>Status</th><th>Duration</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><code>UT-001</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;code&quot; from exp://192.168.1.10:8081/--/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>2 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-002</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;code&quot; from nestmind://auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-003</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;token_hash&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-004</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;type&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-005</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;type&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-006</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;access_token&quot; from nestmind://auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-007</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;refresh_token&quot; from nestmind://auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-008</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;error_code&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-009</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;error&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-010</code></td>
+        <td>Unit Testing</td>
+        <td>Parse auth callback param &quot;type&quot; from https://nestmind.vercel.app/auth/callback</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-011</code></td>
+        <td>Unit Testing</td>
+        <td>parseAuthParams returns empty object for null</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>5 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-012</code></td>
+        <td>Unit Testing</td>
+        <td>parseAuthParams returns empty object for undefined</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-013</code></td>
+        <td>Unit Testing</td>
+        <td>parseAuthParams returns empty object for empty string</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-014</code></td>
+        <td>Unit Testing</td>
+        <td>parseAuthParams ignores queryless URL</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-015</code></td>
+        <td>Unit Testing</td>
+        <td>parseAuthParams handles both ?query and #hash together</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-016</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: single https URL</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-017</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: single http URL</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-018</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject local file:// URI</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-019</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject blob: URI</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-020</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject javascript: URI</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-021</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject data: URI</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-022</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: trim whitespace around https URL</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-023</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: parse JSON array string</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-024</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: parse comma-separated string</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-025</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject non-http string</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-026</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: handle null images</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-027</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: handle undefined images</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-028</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: handle empty array</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-029</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: filter blank and null entries</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-030</code></td>
+        <td>Unit Testing</td>
+        <td>Image sanitizer: reject ftp:// while keeping https://</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-031</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹5,000/mo • Velachery, Chennai</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>201 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-032</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹12,000/mo • Koramangala, Bangalore</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-033</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹1,25,000/mo • Bandra, Mumbai</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-034</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹8,500/mo • Pune</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-035</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹9,000/mo • Adyar</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-036</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹7,500/mo</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-037</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹0/mo • Central, Delhi</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-038</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹15,500/mo • Gachibowli, Hyderabad</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-039</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹6,200/mo • Salt Lake, Kolkata</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-040</code></td>
+        <td>Unit Testing</td>
+        <td>formatRoomSummary formats ₹18,000/mo • Viman Nagar, Pune</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-041</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;Mahesh Anand&quot;, &quot;ma@example.com&quot;) -&gt; &quot;MA&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-042</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;Sankar Narayana&quot;, &quot;sankar@example.com&quot;) -&gt; &quot;SN&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-043</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;Gojo&quot;, &quot;gojo@example.com&quot;) -&gt; &quot;GO&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-044</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;  alice   bob  &quot;, &quot;a@b.com&quot;) -&gt; &quot;AB&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-045</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;&quot;, &quot;testuser@nestmind.app&quot;) -&gt; &quot;TE&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-046</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;&quot;, &quot;x@y.com&quot;) -&gt; &quot;X@&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-047</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;&quot;, &quot;&quot;) -&gt; &quot;&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-048</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;A&quot;, &quot;a@b.com&quot;) -&gt; &quot;A&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-049</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;John Doe Smith&quot;, &quot;j@d.com&quot;) -&gt; &quot;JD&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-050</code></td>
+        <td>Unit Testing</td>
+        <td>getUserInitials(&quot;   &quot;, &quot;nest@mind.io&quot;) -&gt; &quot;NE&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-051</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;early_bird&quot; vs &quot;early_bird&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-052</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;early_bird&quot; vs &quot;night_owl&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-053</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;veg&quot; vs &quot;veg&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-054</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;veg&quot; vs &quot;vegan&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-055</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;no&quot; vs &quot;no&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-056</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;yes&quot; vs &quot;outside_only&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-057</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;day_shift&quot; vs &quot;day_shift&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-058</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;wfh&quot; vs &quot;student&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-059</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;introvert&quot; vs &quot;introvert&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-060</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;extrovert&quot; vs &quot;ambivert&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-061</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;equally&quot; vs &quot;equally&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-062</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;hired_help&quot; vs &quot;by_preference&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-063</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;male&quot; vs &quot;male&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-064</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;female&quot; vs &quot;any&quot; is false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-065</code></td>
+        <td>Unit Testing</td>
+        <td>Preference match &quot;no_pets&quot; vs &quot;no_pets&quot; is true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-066</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #1: ₹3500 within [1000, 6000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-067</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #2: ₹4500 within [2000, 7000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-068</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #3: ₹5500 within [3000, 8000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-069</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #4: ₹6500 within [4000, 9000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-070</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #5: ₹7500 within [5000, 10000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-071</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #6: ₹8500 within [6000, 11000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-072</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #7: ₹9500 within [7000, 12000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-073</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #8: ₹10500 within [8000, 13000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-074</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #9: ₹11500 within [9000, 14000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-075</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #10: ₹12500 within [10000, 15000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-076</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #11: ₹13500 within [11000, 16000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-077</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #12: ₹14500 within [12000, 17000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-078</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #13: ₹15500 within [13000, 18000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-079</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #14: ₹16500 within [14000, 19000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-080</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #15: ₹17500 within [15000, 20000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-081</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #16: ₹18500 within [16000, 21000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-082</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #17: ₹19500 within [17000, 22000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-083</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #18: ₹20500 within [18000, 23000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-084</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #19: ₹21500 within [19000, 24000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-085</code></td>
+        <td>Unit Testing</td>
+        <td>Budget window check #20: ₹22500 within [20000, 25000]</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-086</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #1</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-087</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #2</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-088</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #3</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-089</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #4</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-090</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #5</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-091</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #6</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-092</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #7</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-093</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #8</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-094</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #9</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UT-095</code></td>
+        <td>Unit Testing</td>
+        <td>Conversation room resolver prefers other participant #10</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-001</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (18) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-002</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (19) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-003</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (25) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-004</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (60) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-005</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (99) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-006</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (17) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-007</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (16) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-008</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (0) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-009</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (-5) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-010</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (20.5) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-011</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (NaN) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-012</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (Infinity) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-013</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (null) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-014</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (undefined) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-015</code></td>
+        <td>Validation Testing</td>
+        <td>Age validation (18) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-016</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [0, 5000] -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-017</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [5000, 5000] -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-018</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [5000, 15000] -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-019</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [10000, 25000] -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-020</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [12000, 30000] -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-021</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [15000, 10000] -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-022</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [-100, 5000] -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-023</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [5000, -100] -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-024</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [NaN, 10000] -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-025</code></td>
+        <td>Validation Testing</td>
+        <td>Budget range [5000, NaN] -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-026</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating -2 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-027</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating -1 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-028</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 0 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-029</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 1 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-030</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 2 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-031</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 3 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-032</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 4 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-033</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 5 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-034</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 6 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-035</code></td>
+        <td>Validation Testing</td>
+        <td>Cleanliness rating 7 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-036</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 0 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-037</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 1 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-038</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 2 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-039</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 3 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-040</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 4 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-041</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 5 in 1..5 -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-042</code></td>
+        <td>Validation Testing</td>
+        <td>Noise tolerance rating 6 in 1..5 -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-043</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-12-15&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-044</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2027-01-01&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-045</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-06-30&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-046</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-11-20&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-047</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;15-12-2026&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-048</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026/12/15&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-049</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-13-01&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-050</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-00-10&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-051</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-12-32&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-052</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-053</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;invalid&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-054</code></td>
+        <td>Validation Testing</td>
+        <td>Move-in date &quot;2026-2-5&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-055</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;user@example.com&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-056</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;sankar.dev@gmail.com&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-057</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;test+1@nestmind.app&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-058</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;a@b.co&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-059</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;user@sub.domain.in&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-060</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;plainaddress&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-061</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;@missinguser.com&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-062</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;user@.com&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-063</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;user@domain&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-064</code></td>
+        <td>Validation Testing</td>
+        <td>Email format &quot;&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-065</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (6 chars) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-066</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (12 chars) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-067</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (6 chars) -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-068</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (5 chars) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-069</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (3 chars) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-070</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (0 chars) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-071</code></td>
+        <td>Validation Testing</td>
+        <td>Password length (1 chars) -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-072</code></td>
+        <td>Validation Testing</td>
+        <td>Enum room_type accepts &quot;private&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-073</code></td>
+        <td>Validation Testing</td>
+        <td>Enum room_type accepts &quot;shared&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-074</code></td>
+        <td>Validation Testing</td>
+        <td>Enum room_type accepts &quot;studio&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-075</code></td>
+        <td>Validation Testing</td>
+        <td>Enum room_type accepts &quot;&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-076</code></td>
+        <td>Validation Testing</td>
+        <td>Enum furnishing accepts &quot;furnished&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-077</code></td>
+        <td>Validation Testing</td>
+        <td>Enum furnishing accepts &quot;semi_furnished&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-078</code></td>
+        <td>Validation Testing</td>
+        <td>Enum furnishing accepts &quot;unfurnished&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-079</code></td>
+        <td>Validation Testing</td>
+        <td>Enum furnishing accepts &quot;none&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-080</code></td>
+        <td>Validation Testing</td>
+        <td>Enum sleep_schedule accepts &quot;early_bird&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-081</code></td>
+        <td>Validation Testing</td>
+        <td>Enum sleep_schedule accepts &quot;night_owl&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-082</code></td>
+        <td>Validation Testing</td>
+        <td>Enum sleep_schedule accepts &quot;flexible&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-083</code></td>
+        <td>Validation Testing</td>
+        <td>Enum sleep_schedule accepts &quot;late&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-084</code></td>
+        <td>Validation Testing</td>
+        <td>Enum food_preference accepts &quot;veg&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-085</code></td>
+        <td>Validation Testing</td>
+        <td>Enum food_preference accepts &quot;vegan&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-086</code></td>
+        <td>Validation Testing</td>
+        <td>Enum food_preference accepts &quot;keto&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-087</code></td>
+        <td>Validation Testing</td>
+        <td>Enum smoking accepts &quot;yes&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-088</code></td>
+        <td>Validation Testing</td>
+        <td>Enum smoking accepts &quot;no&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-089</code></td>
+        <td>Validation Testing</td>
+        <td>Enum smoking accepts &quot;outside_only&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-090</code></td>
+        <td>Validation Testing</td>
+        <td>Enum smoking accepts &quot;vape&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-091</code></td>
+        <td>Validation Testing</td>
+        <td>Enum drinking accepts &quot;yes&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-092</code></td>
+        <td>Validation Testing</td>
+        <td>Enum drinking accepts &quot;no&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-093</code></td>
+        <td>Validation Testing</td>
+        <td>Enum drinking accepts &quot;occasionally&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-094</code></td>
+        <td>Validation Testing</td>
+        <td>Enum drinking accepts &quot;daily&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-095</code></td>
+        <td>Validation Testing</td>
+        <td>Enum roommate_gender accepts &quot;male&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-096</code></td>
+        <td>Validation Testing</td>
+        <td>Enum roommate_gender accepts &quot;female&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-097</code></td>
+        <td>Validation Testing</td>
+        <td>Enum roommate_gender accepts &quot;any&quot; -&gt; true</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>VT-098</code></td>
+        <td>Validation Testing</td>
+        <td>Enum roommate_gender accepts &quot;other&quot; -&gt; false</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-001</code></td>
+        <td>Functional Testing</td>
+        <td>TypeScript compiler passes with zero errors (tsc --noEmit)</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>9385 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-002</code></td>
+        <td>Functional Testing</td>
+        <td>ESLint passes with zero errors on source folders</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18217 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-003</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/_layout.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-004</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/index.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-005</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/preferences.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-006</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/auth/callback.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-007</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/_layout.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-008</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/welcome.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-009</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/login.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-010</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/register.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-011</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/verify-email.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-012</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/forgot-password.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-013</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(auth)/reset-password.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-014</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/_layout.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-015</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/discover.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-016</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/listings.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-017</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/favorites.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-018</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/messages.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-019</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/(tabs)/profile.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-020</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/rooms/add-room.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-021</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/rooms/[id].tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-022</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app/chat/[id].tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-023</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: components/DashboardShell.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-024</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: components/index.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-025</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: contexts/AuthContext.tsx</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-026</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: lib/supabase.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-027</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: lib/authCallback.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-028</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: lib/compatibility.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-029</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: lib/conversations.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-030</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: lib/images.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-031</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: constants/theme.ts</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-032</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: app.json</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-033</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: eas.json</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-034</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: vercel.json</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-035</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: package.json</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-036</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: .gitignore</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-037</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: supabase/migrations/001_core_schema.sql</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-038</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: supabase/migrations/002_profile_schema.sql</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-039</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: supabase/migrations/003_profile_completion.sql</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-040</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: supabase/migrations/004_profile_fixes.sql</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-041</code></td>
+        <td>Functional Testing</td>
+        <td>Project file exists and is non-empty: supabase/migrations/005_profile_fks.sql</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-042</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;expo&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-043</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;expo-router&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-044</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;expo-linking&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-045</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;expo-secure-store&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-046</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;react&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-047</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;react-native&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-048</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;react-native-web&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-049</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;react-native-safe-area-context&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-050</code></td>
+        <td>Functional Testing</td>
+        <td>package.json includes dependency &quot;@supabase/supabase-js&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-051</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;start&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-052</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;android&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-053</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;ios&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-054</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;web&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-055</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;build:web&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-056</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;type-check&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-057</code></td>
+        <td>Functional Testing</td>
+        <td>package.json defines script &quot;lint&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-058</code></td>
+        <td>Functional Testing</td>
+        <td>app.json defines deep-link scheme &quot;nestmind&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-059</code></td>
+        <td>Functional Testing</td>
+        <td>app.json configures web static metro output</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-060</code></td>
+        <td>Functional Testing</td>
+        <td>app.json configures Android package com.nestmind.app</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-061</code></td>
+        <td>Functional Testing</td>
+        <td>app.json configures iOS bundleIdentifier com.nestmind.app</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-062</code></td>
+        <td>Functional Testing</td>
+        <td>vercel.json configures SPA rewrite to /index.html</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-063</code></td>
+        <td>Functional Testing</td>
+        <td>.gitignore excludes &quot;.env.local&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-064</code></td>
+        <td>Functional Testing</td>
+        <td>.gitignore excludes &quot;node_modules/&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-065</code></td>
+        <td>Functional Testing</td>
+        <td>.gitignore excludes &quot;.expo/&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-066</code></td>
+        <td>Functional Testing</td>
+        <td>.gitignore excludes &quot;dist/&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-067</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell renders Discover nav item</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-068</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell renders Rooms nav item</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-069</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell renders Favorites nav item</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-070</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell renders Messages nav item</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-071</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell renders Profile nav item</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-072</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell supports web hover auto-open</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-073</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell supports web hover auto-hide</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-074</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell uses native Modal on mobile</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-075</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell includes close button ✕</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-076</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell includes top-right profile button</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-077</code></td>
+        <td>Functional Testing</td>
+        <td>DashboardShell includes Log out button</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-078</code></td>
+        <td>Functional Testing</td>
+        <td>ChatScreen displays room title in header</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-079</code></td>
+        <td>Functional Testing</td>
+        <td>ChatScreen displays formatted rent &amp; place</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-080</code></td>
+        <td>Functional Testing</td>
+        <td>ChatScreen handles Android keyboard height</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-081</code></td>
+        <td>Functional Testing</td>
+        <td>ChatScreen handles web Enter to send / Shift+Enter newline</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-082</code></td>
+        <td>Functional Testing</td>
+        <td>ChatScreen uses safe-area insets</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-083</code></td>
+        <td>Functional Testing</td>
+        <td>MessagesScreen resolves room name per conversation</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-084</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements signIn</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-085</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements signUp</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-086</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements signOut</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-087</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements resetPassword</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-088</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements resendVerification</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>FT-089</code></td>
+        <td>Functional Testing</td>
+        <td>AuthContext exports/implements getAuthRedirectUrl</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-001</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports Colors design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-002</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports Spacing design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-003</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports Radii design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-004</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports FontSizes design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-005</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports FontWeights design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-006</code></td>
+        <td>UI/UX Testing</td>
+        <td>Theme exports Shadows design tokens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-007</code></td>
+        <td>UI/UX Testing</td>
+        <td>Bottom tab bar is hidden in favor of DashboardShell</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-008</code></td>
+        <td>UI/UX Testing</td>
+        <td>DashboardShell uses dark slate canvas (#0B1120 / #0F172A)</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-009</code></td>
+        <td>UI/UX Testing</td>
+        <td>DashboardShell shows online status indicator on top-right profile</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-010</code></td>
+        <td>UI/UX Testing</td>
+        <td>DashboardShell shows + List Room quick action on wide web screens</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-011</code></td>
+        <td>UI/UX Testing</td>
+        <td>Chat input has multiline enabled for Shift+Enter</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-012</code></td>
+        <td>UI/UX Testing</td>
+        <td>Chat FlatList keeps keyboardShouldPersistTaps=&quot;handled&quot;</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-013</code></td>
+        <td>UI/UX Testing</td>
+        <td>Rooms details screen passes listingId to chat route</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-014</code></td>
+        <td>UI/UX Testing</td>
+        <td>Auth callback screen handles web &amp; mobile verification states</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>UX-015</code></td>
+        <td>UI/UX Testing</td>
+        <td>Verify email screen supports resending confirmation link</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

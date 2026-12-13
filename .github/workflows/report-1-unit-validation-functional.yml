@@ -1,0 +1,41 @@
+name: Report 1 - Core Unit, Validation, Functional & UI/UX
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  report-unit-validation-functional:
+    name: Core Automated Suite (285 Cases)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Unit, Validation, Functional & UI/UX Tests
+        env:
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co' }}
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-anon-key' }}
+        run: node scripts/tests/run-unit-validation-functional.mjs
+
+      - name: Upload Report 1 Artifacts (HTML & Excel)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-1-unit-validation-functional
+          path: |
+            reports/report-1-unit-validation-functional.html
+            reports/report-1-unit-validation-functional.xlsx
+          retention-days: 30

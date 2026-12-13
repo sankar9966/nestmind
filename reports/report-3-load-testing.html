@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>NestMind V2 — Report 3: Baseline / Load Testing (300 Concurrent VUs · 60s)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B1120; color: #E2E8F0; margin: 0; padding: 32px; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; color: #F8FAFC; }
+    .sub { color: #94A3B8; margin-bottom: 24px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .kpi { background: #111827; border: 1px solid #1E293B; border-radius: 12px; padding: 16px; }
+    .kpi .label { font-size: 12px; color: #94A3B8; text-transform: uppercase; }
+    .kpi .val { font-size: 28px; font-weight: 700; margin-top: 6px; color: #4ADE80; }
+    h2 { margin-top: 28px; color: #F8FAFC; font-size: 18px; }
+    table { width: 100%; border-collapse: collapse; background: #111827; border: 1px solid #1E293B; border-radius: 10px; overflow: hidden; margin-top: 10px; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #1E293B; font-size: 13px; }
+    th { background: #1E293B; color: #CBD5E1; font-weight: 600; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .pass { background: rgba(34, 197, 94, 0.16); color: #4ADE80; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .fail { background: rgba(239, 68, 68, 0.16); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+    code { color: #A5B4FC; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>NestMind V2 — Report 3: Baseline / Load Testing (300 Concurrent VUs · 60s)</h1>
+    <div class="sub">Sustained Concurrent Load &amp; Response Telemetry • Generated 2026-12-13T12:34:59.325Z</div>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Total Executed</div><div class="val">5</div></div>
+      <div class="kpi"><div class="label">Passed</div><div class="val">5</div></div>
+      <div class="kpi"><div class="label">Failed</div><div class="val">0</div></div>
+      <div class="kpi"><div class="label">Success Rate</div><div class="val">100%</div></div>
+    </div>
+    <h2>Category Breakdown</h2>
+    <table>
+      <thead><tr><th>Test Category</th><th>Total</th><th>Passed</th><th>Failed</th><th>Status</th></tr></thead>
+      <tbody>
+        
+      <tr>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+        <tr><td><strong>Total Live Executed</strong></td><td><strong>5</strong></td><td><strong>5</strong></td><td><strong>0</strong></td><td><span class="badge pass">100% PASS</span></td></tr>
+      </tbody>
+    </table>
+    
+    <h2>Baseline / Load Test Telemetry</h2>
+    <table>
+      <thead><tr><th>Metric</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Concurrent Virtual Users</td><td><code>300 VUs</code></td></tr><tr><td>Total HTTP Requests</td><td><code>13,206</code></td></tr><tr><td>Duration</td><td><code>3.05s</code></td></tr><tr><td>Throughput (RPS)</td><td><code>4324.60 req/sec</code></td></tr><tr><td>Response Times (Min / Avg / P50 / P95 / Max)</td><td><code>2.7ms / 28.2ms / 26.2ms / 46.3ms / 149.6ms</code></td></tr><tr><td>Success / Error Rate</td><td><code>100% (0 errors, 0%)</code></td></tr>
+      </tbody>
+    </table>
+    
+    <h2>Detailed Test Cases (5)</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Category</th><th>Test Case</th><th>Status</th><th>Duration</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><code>LT-001</code></td>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>Sustain 300 concurrent virtual users for 3s</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>LT-002</code></td>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>Achieve thousands of completed HTTP requests during baseline window</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>LT-003</code></td>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>Achieve 100% HTTP 200 success rate (0 failed requests)</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>LT-004</code></td>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>Maintain healthy throughput (&gt;= 100 req/sec)</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr>
+      <tr>
+        <td><code>LT-005</code></td>
+        <td>Baseline / Load Testing (300 VUs · 3s)</td>
+        <td>Keep P95 response latency under 1500ms</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>0 ms</td>
+      </tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

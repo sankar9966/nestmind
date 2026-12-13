@@ -1,0 +1,17 @@
+{
+  "name": "nestmind-appium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Node.js Appium end-to-end mobile test suite for NestMind V2 (Android & iOS)",
+  "scripts": {
+    "test:android": "node tests/nestmind.mobile.e2e.mjs --platform=android",
+    "test:ios": "node tests/nestmind.mobile.e2e.mjs --platform=ios",
+    "test:verify": "node tests/nestmind.mobile.e2e.mjs --verify-only"
+  },
+  "dependencies": {
+    "appium": "^2.11.0",
+    "exceljs": "^4.4.0",
+    "webdriverio": "^9.0.0"
+  }
+}

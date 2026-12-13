@@ -1,0 +1,40 @@
+name: Report 4 - Appium Mobile E2E & Deployable Status
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  report-appium-mobile-deploy:
+    name: Appium Mobile E2E & Deployable Status
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify Appium Node.js Mobile E2E Suite & Deployable Status
+        run: |
+          node appium-tests/tests/nestmind.mobile.e2e.mjs --verify-only
+          node scripts/tests/run-appium-report.mjs
+
+      - name: Upload Report 4 Artifacts (HTML & Excel)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-4-appium-mobile-deploy
+          path: |
+            reports/report-4-appium-mobile-deploy.html
+            reports/report-4-appium-mobile-deploy.xlsx
+          retention-days: 30

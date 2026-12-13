@@ -1,0 +1,18 @@
+{
+  "telemetry": {
+    "Concurrent Virtual Users": "300 VUs",
+    "Total HTTP Requests": "13,206",
+    "Duration": "3.05s",
+    "Throughput (RPS)": "4324.60 req/sec",
+    "Response Times (Min / Avg / P50 / P95 / Max)": "2.7ms / 28.2ms / 26.2ms / 46.3ms / 149.6ms",
+    "Success / Error Rate": "100% (0 errors, 0%)"
+  },
+  "totalRequests": 13206,
+  "errorCount": 0,
+  "rps": 4324.604428537713,
+  "minMs": 2.7021999999997206,
+  "avgMs": 28.17654283658952,
+  "p50Ms": 26.21900000000005,
+  "p95Ms": 46.27639999999974,
+  "maxMs": 149.59270000000015
+}

@@ -28,7 +28,9 @@
     "@types/react": "~19.3.0",
     "eslint": "^8.57.1",
     "eslint-config-expo": "~58.0.4",
+    "exceljs": "^4.4.0",
     "react-dom": "19.3.0",
+    "selenium-webdriver": "^4.51.0",
     "typescript": "~6.0.3"
   },
   "scripts": {

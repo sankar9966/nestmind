@@ -1,0 +1,46 @@
+name: Report 3 - Baseline Load Testing (300 VUs · 60s)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  report-load-testing:
+    name: Baseline Load Test (300 Concurrent VUs · 60s)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Web Application for Load Target
+        env:
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co' }}
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-anon-key' }}
+          EXPO_NO_TELEMETRY: '1'
+        run: npx expo export --platform web
+
+      - name: Run 300 Concurrent VUs Load Test (60s)
+        run: node scripts/tests/run-load-test.mjs
+
+      - name: Upload Report 3 Artifacts (Telemetry, HTML & Excel)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-3-load-testing
+          path: |
+            reports/load-test-telemetry.json
+            reports/report-3-load-testing.html
+            reports/report-3-load-testing.xlsx
+          retention-days: 30

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>NestMind V2 — Report 2: Selenium Headless Chrome Web E2E &amp; UI/UX</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B1120; color: #E2E8F0; margin: 0; padding: 32px; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; color: #F8FAFC; }
+    .sub { color: #94A3B8; margin-bottom: 24px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .kpi { background: #111827; border: 1px solid #1E293B; border-radius: 12px; padding: 16px; }
+    .kpi .label { font-size: 12px; color: #94A3B8; text-transform: uppercase; }
+    .kpi .val { font-size: 28px; font-weight: 700; margin-top: 6px; color: #4ADE80; }
+    h2 { margin-top: 28px; color: #F8FAFC; font-size: 18px; }
+    table { width: 100%; border-collapse: collapse; background: #111827; border: 1px solid #1E293B; border-radius: 10px; overflow: hidden; margin-top: 10px; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #1E293B; font-size: 13px; }
+    th { background: #1E293B; color: #CBD5E1; font-weight: 600; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .pass { background: rgba(34, 197, 94, 0.16); color: #4ADE80; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .fail { background: rgba(239, 68, 68, 0.16); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+    code { color: #A5B4FC; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>NestMind V2 — Report 2: Selenium Headless Chrome Web E2E &amp; UI/UX</h1>
+    <div class="sub">End-to-End Web Browser Automation + Excel Analysis • Generated 2026-12-13T12:36:03.717Z</div>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Total Executed</div><div class="val">25</div></div>
+      <div class="kpi"><div class="label">Passed</div><div class="val">25</div></div>
+      <div class="kpi"><div class="label">Failed</div><div class="val">0</div></div>
+      <div class="kpi"><div class="label">Success Rate</div><div class="val">100%</div></div>
+    </div>
+    <h2>Category Breakdown</h2>
+    <table>
+      <thead><tr><th>Test Category</th><th>Total</th><th>Passed</th><th>Failed</th><th>Status</th></tr></thead>
+      <tbody>
+        
+      <tr>
+        <td>Selenium E2E Testing</td>
+        <td>20</td>
+        <td>20</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+      <tr>
+        <td>UI/UX Testing</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td><span class="badge pass">PASS</span></td>
+      </tr>
+        <tr><td><strong>Total Live Executed</strong></td><td><strong>25</strong></td><td><strong>25</strong></td><td><strong>0</strong></td><td><span class="badge pass">100% PASS</span></td></tr>
+      </tbody>
+    </table>
+    
+    
+    <h2>Detailed Test Cases (25)</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Category</th><th>Test Case</th><th>Status</th><th>Duration</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><code>SEL-001</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Root entry page loads and mounts #root container</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>455 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-002</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Welcome screen renders primary brand and navigation actions</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>832 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-003</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Login screen renders email and password inputs</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>313 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-004</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Register screen renders full name, email, password &amp; confirm inputs</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>290 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-005</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Forgot Password screen renders email input and reset action</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-006</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Verify Email screen renders verification instructions</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>588 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-007</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Reset Password screen loads without crash</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>143 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-008</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Auth Callback screen handles missing params gracefully on web</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>711 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-009</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /discover loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-010</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /listings loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>159 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-011</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /favorites loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>163 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-012</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /messages loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>176 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-013</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /profile loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>169 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-014</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /preferences loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>159 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-015</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Route /rooms/add-room loads cleanly with HTTP 200 and mounted root</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>158 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-016</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Static JS bundle and index.html return HTTP 200</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>76 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-017</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Document title is defined on rendered web app</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>191 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-018</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>No uncaught page errors during route transitions</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>415 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-019</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>Browser history back/forward navigation works cleanly</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>346 ms</td>
+      </tr>
+      <tr>
+        <td><code>SEL-020</code></td>
+        <td>Selenium E2E Testing</td>
+        <td>SPA fallback serves index.html for dynamic routes</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+      </tr>
+      <tr>
+        <td><code>UIW-001</code></td>
+        <td>UI/UX Testing</td>
+        <td>Desktop viewport (1440x900) has zero horizontal overflow</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>545 ms</td>
+      </tr>
+      <tr>
+        <td><code>UIW-002</code></td>
+        <td>UI/UX Testing</td>
+        <td>Tablet viewport (768x1024) has zero horizontal overflow</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>660 ms</td>
+      </tr>
+      <tr>
+        <td><code>UIW-003</code></td>
+        <td>UI/UX Testing</td>
+        <td>Mobile web viewport (390x844) has zero horizontal overflow</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>918 ms</td>
+      </tr>
+      <tr>
+        <td><code>UIW-004</code></td>
+        <td>UI/UX Testing</td>
+        <td>Auth callback card renders cleanly at 390x844 mobile width</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>892 ms</td>
+      </tr>
+      <tr>
+        <td><code>UIW-005</code></td>
+        <td>UI/UX Testing</td>
+        <td>Web page background color uses dark/brand theme styling</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>150 ms</td>
+      </tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

@@ -1,4 +1,4 @@
-name: NestMind CI & Test Report
+name: Report 2 - Selenium Web E2E & Excel Analysis
 
 on:
   push:
@@ -7,7 +7,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  test-report:
+  report-selenium-web-e2e:
+    name: Selenium Headless Chrome Web E2E
     runs-on: ubuntu-latest
 
     steps:
@@ -23,16 +24,24 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run NestMind Test Suite & Generate Report
+      - name: Build Web Application (Expo Static Export)
         env:
           EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co' }}
           EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-anon-key' }}
-        run: node scripts/run-ci-tests.mjs
+          EXPO_NO_TELEMETRY: '1'
+        run: npx expo export --platform web
 
-      - name: Upload HTML Test Report Artifact
+      - name: Verify Chrome & Run Selenium E2E Suite
+        run: |
+          google-chrome --version
+          node scripts/tests/run-selenium-e2e.mjs
+
+      - name: Upload Report 2 Artifacts (Excel & HTML)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: nestmind-test-report
-          path: reports/test-report.html
+          name: report-2-selenium-web-e2e-excel
+          path: |
+            reports/report-2-selenium-web-e2e.xlsx
+            reports/report-2-selenium-web-e2e.html
           retention-days: 30
