@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NestMind Test Execution Report</title>
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #e2e8f0; padding: 32px; }
+  .wrap { max-width: 1000px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 26px; color: #f8fafc; }
+  .sub { color: #94a3b8; margin-bottom: 24px; font-size: 14px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-bottom: 28px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; }
+  .card .label { color: #94a3b8; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .card .val { font-size: 24px; font-weight: 700; margin-top: 6px; color: #f8fafc; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; margin-bottom: 28px; }
+  th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #334155; font-size: 14px; }
+  th { background: #0f172a; color: #94a3b8; font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .PASS { background: rgba(34,197,94,0.15); color: #4ade80; }
+  .FAIL { background: rgba(239,68,68,0.15); color: #f87171; }
+  .SKIPPED { background: rgba(245,158,11,0.15); color: #fbbf24; }
+  .err { color: #fca5a5; font-family: monospace; font-size: 12px; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>NestMind Test Execution Report</h1>
+    <div class="sub">Generated 2026-12-12T07:07:28.726Z • Duration: 31.32s</div>
+    <div class="cards">
+      <div class="card"><div class="label">Total Cases</div><div class="val">14</div></div>
+      <div class="card"><div class="label">Passed</div><div class="val" style="color:#4ade80">13</div></div>
+      <div class="card"><div class="label">Failed</div><div class="val" style="color:#f87171">0</div></div>
+      <div class="card"><div class="label">Skipped</div><div class="val" style="color:#fbbf24">1</div></div>
+      <div class="card"><div class="label">Pass Rate</div><div class="val">100.0%</div></div>
+    </div>
+    <table>
+      <thead><tr><th>Test Category</th><th>Total</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Unit Testing</td><td>5</td><td>5</td><td>0</td><td>0</td><td><span class="badge PASS">PASS</span></td></tr><tr><td>Validation Testing</td><td>4</td><td>4</td><td>0</td><td>0</td><td><span class="badge PASS">PASS</span></td></tr><tr><td>Functional Testing</td><td>2</td><td>2</td><td>0</td><td>0</td><td><span class="badge PASS">PASS</span></td></tr><tr><td>UI/UX Testing</td><td>2</td><td>2</td><td>0</td><td>0</td><td><span class="badge PASS">PASS</span></td></tr><tr><td>End-to-End Testing</td><td>1</td><td>0</td><td>0</td><td>1</td><td><span class="badge SKIPPED">SKIPPED</span></td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead><tr><th>Category</th><th>Test Case</th><th>Duration</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Unit Testing</td><td>Parse PKCE ?code= callback URL</td><td>2ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Unit Testing</td><td>Parse token_hash &amp; type=email callback URL</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Unit Testing</td><td>Parse hash fragment #access_token &amp; #refresh_token</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Unit Testing</td><td>Parse expired-link error_code=otp_expired</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Unit Testing</td><td>Image URL validator accepts http/https and rejects invalid</td><td>4ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Validation Testing</td><td>Profile age constraint &gt;= 18</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Validation Testing</td><td>Budget min &lt;= max constraint</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Validation Testing</td><td>Preferences cleanliness/noise integer 1..5</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Validation Testing</td><td>Move-in date YYYY-MM-DD format</td><td>0ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Functional Testing</td><td>TypeScript typecheck (tsc --noEmit)</td><td>9169ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>Functional Testing</td><td>ESLint check (expo lint)</td><td>22127ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>UI/UX Testing</td><td>Required auth &amp; tab routes exist</td><td>11ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>UI/UX Testing</td><td>Vercel SPA rewrite config exists for /auth/callback</td><td>1ms</td><td><span class="badge PASSED">PASSED</span></td></tr><tr><td>End-to-End Testing</td><td>Device/Browser E2E flow (requires Expo Go / Playwright / Detox)<div class="err">No automated E2E device/browser runner configured in CI</div></td><td>0ms</td><td><span class="badge SKIPPED">SKIPPED</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
