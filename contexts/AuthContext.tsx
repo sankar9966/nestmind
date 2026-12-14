@@ -1,11 +1,16 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
+import { Platform } from 'react-native';
 import * as Linking from 'expo-linking';
 import { Session, User } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase';
 import { mergeAuthCallbackParams, processAuthCallback } from '@/lib/authCallback';
 
 export function getAuthRedirectUrl(): string {
-  return Linking.createURL('/auth/callback');
+  const rawBaseUrl =
+    Platform.OS === 'web' ? process.env.EXPO_PUBLIC_BASE_URL?.trim() : '';
+  const trimmedBaseUrl = rawBaseUrl ? rawBaseUrl.replace(/^\/+|\/+$/g, '') : '';
+  const prefix = trimmedBaseUrl ? `/${trimmedBaseUrl}` : '';
+  return Linking.createURL(`${prefix}/auth/callback`);
 }
 
 interface AuthContextValue {
